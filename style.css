@@ -1,0 +1,10 @@
+/* Grundlayout der Seite, der Automat selbst steht in src/styles/arcade.css */
+html,
+body {
+    height: 100%;
+}
+
+body {
+    margin: 0;
+    overflow: hidden;
+}
